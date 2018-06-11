@@ -1,4 +1,3 @@
-# Ben
 ## Kimim?
 Merhaba arkadaşlar, ben Selman ;) [LinkedIn](https://www.linkedin.com/in/selmankahya/) hesabımdan profesyonel özgeçmişimle alakalı tüm detaylara ulaşabilirsiniz. Orada yazanların dışında; genellikle çekingen bir insanım. Önplanda olmaktan çoğunlukla rahatsızlık duyuyorum, fakat gerektiğinde insiyatif alıp yapılması gereken bir uğraş için konfor alanımın dışına çıkmaya hazırım. Kendimi liderlik, süreç yönetimi, ve mühendislik noktalarında geliştirmeye çalışıyorum. İlgi duyduğum bu konulara kafa yorup, fikirlerimi yazı, resım ve video medyumunda -ilgi çekici bir formatta- paylaşmanın bana çok şey kattığını farkettim. Hem bu paylaşımlarıma devam etmek, hem de sizleri benzerini/daha güzelini yapmaya teşvik etmek için bu dökümanı oluşturmaya karar verdim :)
 
