@@ -30,6 +30,3 @@ Henüz yayınlanmamış (taslak) yazılar için Pull Requests sayfasına bakıp 
 
 ### Sürece katılanlara teşekkür
 Video metni için yardımda bulunanları paylaştığım o videonun sonunda isimleriyle listeleyip, teşekkür etmek istiyorum.
-
-## Canlı yayınlar
-// Ekleniyor..
