@@ -10,5 +10,5 @@
   - [Paylaşacak birşeyim yok](https://github.com/SelmanKahya/youtuber/wiki/Sen#payla%C5%9Facak-bir%C5%9Feyim-yok-bir-konuda-uzman-de%C4%9Filim-ne-yapmal%C4%B1y%C4%B1m)
   - [Hangi ekipmanlar?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-ekipmanlar%C4%B1-almal%C4%B1y%C4%B1m)
   - [Hangi yazılım?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
-  - [Ne kadar para kazanabilirim?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
+  - [Para $$$](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
 - Ekleniyor..
