@@ -12,14 +12,13 @@ Youtube'da tecrübe paylaşımına iten alt sebep ise 2010 senesinde, üniversit
 ### Kanalımın istatistikleri
 11 Haziran 2018 itibariyle kanalımda alakalı bazı istatistikler:
 
-Toplam video izlenme sayısı: 2.4 milyon+
-Toplam video izlenme dakikası: 12.5 milyon+ dakika
-Toplam elde edilen gelir: $944+
+- Toplam video izlenme sayısı: 2.4 milyon+
+- Toplam video izlenme dakikası: 12.5 milyon+ dakika
+- Toplam elde edilen gelir: $944+
+- Demografik detaylar:
 
-Demografik detaylar:
 
-
-Yaş | İzlenme Dakikası | Erkek | Kadın
+Yaş | İzlenme dakikası | Erkek | Kadın
 --- | --- | --- | ---
 13–17 yaş | 6.1% | 81% | 19%
 18–24 yaş | 49% | 86% | 14%
