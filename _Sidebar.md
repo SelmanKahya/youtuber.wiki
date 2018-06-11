@@ -1,0 +1,15 @@
+- Ben
+  - Kimim?
+  - Kanalımın çıkış noktası
+  - Kanalımın istatistikleri
+  - Video hazırlama sürecim
+  - Canlı yayınlar
+- Sen
+  - Bir kanal aç!
+  - Akla gelen sorular
+    - Hangi konuda video çekmelisin?
+    - Paylaşacak birşeyim yok, ne yapmalıyım?
+    - Hangi ekipmanları almalıyım
+    - Hangi yazılımları kullanmam gerekiyor? Montaj nasıl yapacağım?
+    - Ne kadar para kazanabilirim?
+- Daha fazla başlık ekleniyor..
