@@ -4,10 +4,10 @@
 - [Video hazırlama sürecim](https://github.com/SelmanKahya/youtuber/wiki/Ben#videohaz%C4%B1rlama-s%C3%BCrecim)
 - [Canlı yayınlar](https://github.com/SelmanKahya/youtuber/wiki/Ben#canl%C4%B1-yay%C4%B1nlar)
 - [Bir kanal aç!](https://github.com/SelmanKahya/youtuber/wiki/Sen)
-- Akla gelen sorular
+- [Akla gelen sorular](https://github.com/SelmanKahya/youtuber/wiki/Sen#akla-gelen-sorular)
   - [Hangi konuda video çekmelisin?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-konuda-video-%C3%A7ekmeliyim)
   - [Paylaşacak birşeyim yok, ne yapmalıyım?](https://github.com/SelmanKahya/youtuber/wiki/Sen#payla%C5%9Facak-bir%C5%9Feyim-yok-bir-konuda-uzman-de%C4%9Filim-ne-yapmal%C4%B1y%C4%B1m)
   - [Hangi ekipmanları almalıyım](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-ekipmanlar%C4%B1-almal%C4%B1y%C4%B1m)
   - [Hangi yazılım?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
-  - [https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1mNe kadar para kazanabilirim?]
+  - [Ne kadar para kazanabilirim?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
 - Ekleniyor..
