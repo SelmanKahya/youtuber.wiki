@@ -1,4 +1,23 @@
 ## Akla gelen sorular
+
+### Hangi tür video çekmeliyim?
+#### Canlı yayınlar
+// Ekleniyor..
+#### Röportaj
+// Ekleniyor..
+#### Vlog
+// Ekleniyor..
+#### Ürün inceleme
+// Ekleniyor..
+#### How-to
+// Ekleniyor..
+#### Soru-cevap
+// Ekleniyor..
+#### Eğitimsel
+// Ekleniyor..
+#### Motivasyonel
+// Ekleniyor..
+
 ### Hangi konuda video çekmeliyim?
 Ahlaki ve etik kaygılar güderek insanlara hayatlarına adapte edebilecekleri bir değer sağlamak çok önemli. Tamamiyle eğlence ve vakit öldürmeye yönelik içerik üretilmemesi gerektiği düşüncesindeyim. Bu tür içerikleri tüketmek yalnızca sizi etkiliyorken, sizin bu tarz içerikler üretip çok sayıda insanın vaktini *boşa* harcamanız büyük bir yükümlülük. 
 
