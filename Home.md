@@ -19,8 +19,8 @@ Geliştirilme aşamasında olan videolara aşağıdaki linkten ulaşabilirsin. Y
 
 # Konular
 - [Kimim?](https://github.com/SelmanKahya/youtuber/wiki/Ben#kimim)
-- [Benim Kanalım](https://github.com/SelmanKahya/youtuber/wiki/Ben#ben)
-  - [Çıkış noktası](https://github.com/SelmanKahya/youtuber/wiki/Ben#kanal%C4%B1m%C4%B1n-%C3%A7%C4%B1k%C4%B1%C5%9F-noktas%C4%B1)
+- [Benim Kanalım](https://github.com/SelmanKahya/youtuber/wiki/Ben#youtube-kanal%C4%B1m)
+  - [Çıkış noktası](https://github.com/SelmanKahya/youtuber/wiki/Ben#%C3%87%C4%B1k%C4%B1%C5%9F-noktas%C4%B1)
   - [İstatistikler](https://github.com/SelmanKahya/youtuber/wiki/Ben#kanal%C4%B1m%C4%B1n-istatistikleri)
   - [Video hazırlama sürecim](https://github.com/SelmanKahya/youtuber/wiki/Ben#videohaz%C4%B1rlama-s%C3%BCrecim)
 - [Bir kanal aç!](https://github.com/SelmanKahya/youtuber/wiki/Sen)
