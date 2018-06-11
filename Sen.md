@@ -1,6 +1,6 @@
 Hayatta gelmek istediğiniz nokta ne olursa olsun fikirlerinizi efektif bir şekilde etrafınızdakilere iletebilmeniz çok önemli. Sosyal medyayı efektif kullanarak bu yeteneğinizi hızlı bir şekilde geliştirebilirsiniz.
 
-Genel olarak üç medyum var; yazı, resim ve video. En az efor gerektiren yazı paylaşımı oluyor, video ise en zahmetli paylaşım metodu. Benim tavsiyem bu üçünü de kullanmayı öğrenmeniz. Blog yazılarıyla fikirlerinizi güzel bir akış içerisinde sunmayı, Facebook/Instagram kullanarak yüksek kalite resimlerle olayları hikayeleştirmeyi, ve Youtube/Twitch kullanarak insanları eğlendirirken birşeyler öğrenmesini sağlayabilirsiniz.
+Genel olarak sosyal medyada paylaşım yapabileceğiniz üç medyum var; yazı, resim ve video. En az efor gerektiren yazı paylaşımı oluyor, video ise en zahmetli paylaşım metodu. Benim tavsiyem bu üçünü de kullanmayı öğrenmeniz. Blog yazılarıyla fikirlerinizi güzel bir akış içerisinde sunmayı, Facebook/Instagram kullanarak yüksek kalite resimlerle olayları hikayeleştirmeyi, ve Youtube/Twitch kullanarak insanları eğlendirirken birşeyler öğrenmesini sağlayabilirsiniz.
 
 Videonun yazı ve resime kıyasla bir avantajı da sunum/toplum önünde konuşma kabiliyetlerizi geliştirmesi. Ayrıca öğrendikleriniz gündelik hayatta eş, dost, arkadaşlarınızla iletişim kurarken çok işinize yarayacak. Kariyer konusunda uzun vadede getirilerinin büyük olacağını düşünüyor ve video paylaşımına öncelik vermeye çalışıyorum.
 
