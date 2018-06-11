@@ -10,7 +10,7 @@ Ek olarak, yeni paylaşacağım videolar için metinleri ilk olarak sizlerle pay
 
 Geliştirilme aşamasında olan videolara aşağıdaki linkten ulaşabilirsin. Yorum bırakıp destek olursan senden kralı yok!
 
-[Video taslakları için tıkla &raquo;](https://github.com/SelmanKahya/youtube-video/pulls)
+[Video taslakları için tıkla &raquo;](https://github.com/SelmanKahya/youtuber/issues)
 
 #### Video fikirleri
 Şu konuda video çekmelisin dediğin bir video fikri varsa şuraya yazabilirsin:
