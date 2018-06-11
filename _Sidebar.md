@@ -1,13 +1,13 @@
-- Kimim?
-- Kanalımın çıkış noktası
-- Kanalımın istatistikleri
-- Video hazırlama sürecim
-- Canlı yayınlar
-- Bir kanal aç!
+- [Kimim?](https://github.com/SelmanKahya/youtuber/wiki/Ben#kimim)
+- [Kanalımın çıkış noktası](https://github.com/SelmanKahya/youtuber/wiki/Ben#kanal%C4%B1m%C4%B1n-%C3%A7%C4%B1k%C4%B1%C5%9F-noktas%C4%B1)
+- [Kanalımın istatistikleri](https://github.com/SelmanKahya/youtuber/wiki/Ben#kanal%C4%B1m%C4%B1n-istatistikleri)
+- [Video hazırlama sürecim](https://github.com/SelmanKahya/youtuber/wiki/Ben#videohaz%C4%B1rlama-s%C3%BCrecim)
+- [Canlı yayınlar](https://github.com/SelmanKahya/youtuber/wiki/Ben#canl%C4%B1-yay%C4%B1nlar)
+- [Bir kanal aç!](https://github.com/SelmanKahya/youtuber/wiki/Sen)
 - Akla gelen sorular
-  - Hangi konuda video çekmelisin?
-  - Paylaşacak birşeyim yok, ne yapmalıyım?
-  - Hangi ekipmanları almalıyım
-  - Hangi yazılımları kullanmam gerekiyor? Montaj nasıl yapacağım?
-  - Ne kadar para kazanabilirim?
+  - [Hangi konuda video çekmelisin?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-konuda-video-%C3%A7ekmeliyim)
+  - [Paylaşacak birşeyim yok, ne yapmalıyım?](https://github.com/SelmanKahya/youtuber/wiki/Sen#payla%C5%9Facak-bir%C5%9Feyim-yok-bir-konuda-uzman-de%C4%9Filim-ne-yapmal%C4%B1y%C4%B1m)
+  - [Hangi ekipmanları almalıyım](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-ekipmanlar%C4%B1-almal%C4%B1y%C4%B1m)
+  - [Hangi yazılım?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
+  - [https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1mNe kadar para kazanabilirim?]
 - Ekleniyor..
