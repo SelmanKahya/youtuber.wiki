@@ -6,7 +6,7 @@
 - [Bir kanal aç!](https://github.com/SelmanKahya/youtuber/wiki/Sen)
 - [Akla gelen sorular](https://github.com/SelmanKahya/youtuber/wiki/Sen#akla-gelen-sorular)
   - [Hangi tür video?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-t%C3%BCr-video-%C3%A7ekmeliyim)
-  - [Hangi konuda video?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-konuda-video-%C3%A7ekmeliyim)
+  - [Hangi kategoride video?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-kategoride-video-%C3%A7ekmeliyim)
   - [Paylaşacak birşeyim yok](https://github.com/SelmanKahya/youtuber/wiki/Sen#payla%C5%9Facak-bir%C5%9Feyim-yok-bir-konuda-uzman-de%C4%9Filim-ne-yapmal%C4%B1y%C4%B1m)
   - [Hangi ekipmanlar?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-ekipmanlar%C4%B1-almal%C4%B1y%C4%B1m)
   - [Hangi yazılım?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-yaz%C4%B1l%C4%B1mlar%C4%B1-kullanmam-gerekiyor-montaj-nas%C4%B1l-yapaca%C4%9F%C4%B1m)
