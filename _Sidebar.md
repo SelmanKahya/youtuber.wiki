@@ -3,7 +3,6 @@
   - [Kanalımın çıkış noktası](https://github.com/SelmanKahya/youtuber/wiki/Ben#kanal%C4%B1m%C4%B1n-%C3%A7%C4%B1k%C4%B1%C5%9F-noktas%C4%B1)
   - [Kanalımın istatistikleri](https://github.com/SelmanKahya/youtuber/wiki/Ben#kanal%C4%B1m%C4%B1n-istatistikleri)
   - [Video hazırlama sürecim](https://github.com/SelmanKahya/youtuber/wiki/Ben#videohaz%C4%B1rlama-s%C3%BCrecim)
-- [Canlı yayınlar](https://github.com/SelmanKahya/youtuber/wiki/Ben#canl%C4%B1-yay%C4%B1nlar)
 - [Bir kanal aç!](https://github.com/SelmanKahya/youtuber/wiki/Sen)
 - [Akla gelen sorular](https://github.com/SelmanKahya/youtuber/wiki/Sen#akla-gelen-sorular)
   - [Hangi tür video?](https://github.com/SelmanKahya/youtuber/wiki/Sen#hangi-t%C3%BCr-video-%C3%A7ekmeliyim)
