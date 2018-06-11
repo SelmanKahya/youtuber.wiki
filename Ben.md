@@ -27,7 +27,7 @@ Youtube'da paylaştığım videolar için ilk olarak metni yazıyorum, ardından
 
 Bu konuyu düşünürken şu sonuca vardım; video hazırlama sürecini herkesin gözlemleyebileceği şekilde daha şeffaf bir şekilde ilerletebilirsem iki büyük kazanımı beraberinde getirecek. Birincisi, farklı fikirlerin birleşmesi ve bu fikirlerin subjektif değil de objektif bir hal alması, içeriklerimin kalitesini ziyadesiyle arttıracak. İkincisi ise benzer şekilde içerik üretmeyi düşünen arkadaşlar için başlangıç noktası olacak ve sosyal medyada içerik üretmenin aslında düşünüldüğü kadar zor bir eylem olmadığının farkına varacaklar.
 
-Henüz yayınlanmamış (taslak) yazılar için Pull Requests sayfasına bakıp geribildirimde bulunabilirsiniz.
+Henüz yayınlanmamış (taslak) yazılar için [şu sayfaya](https://github.com/SelmanKahya/youtuber/pulls) bakıp geribildirimde bulunabilirsiniz.
 
 #### Sürece katılanlara teşekkür
 Video metni için yardımda bulunanları paylaştığım o videonun sonunda isimleriyle listeleyip, teşekkür etmek istiyorum.
