@@ -7,7 +7,8 @@ Videonun yazı ve resime kıyasla bir avantajı da sunum/toplum önünde konuşm
 ## Akla gelen sorular
 
 ### Hangi tür video çekmeliyim?
-// Ekleniyor..
+Çekeceğiniz videonun türü konudan konuya farklılık gösterecektir. İlk etapta sizi en çok heyecanlandıran ve hoşuna giden bir tiple başlayabilirsin.
+
 #### Canlı yayınlar
 Bu yazıyı yazdığım esnada yaklaşık 10-15 canlı yayın yaptım. Bu canlı yayınlardan edindiğim tecrübe şu şekilde:
 
@@ -29,12 +30,25 @@ Benim canlı yayınlarıma bu linklerden ulaşabilirsiniz:
 - [[Timebendr] Mobil oyun kodlama](https://www.youtube.com/watch?v=391UKO_lv7Q&list=PLTXQHe5cDvq3dMCh99-tmlzBhBqkqA9RR)
 
 #### Röportaj
+- Ekleniyor.
+
 #### Vlog
+- Ekleniyor.
+
 #### Ürün inceleme
+- Ekleniyor.
+
 #### How-to
+- Ekleniyor.
+
 #### Soru-cevap
+- Ekleniyor.
+
 #### Eğitimsel
+- Ekleniyor.
+
 #### Motivasyonel
+- Ekleniyor.
 
 ### Hangi kategoride video çekmeliyim?
 Ahlaki ve etik kaygılar güderek insanlara hayatlarına adapte edebilecekleri bir değer sağlamak çok önemli. Tamamiyle eğlence ve vakit öldürmeye yönelik içerik üretilmemesi gerektiği düşüncesindeyim. Bu tür içerikleri tüketmek yalnızca sizi etkiliyorken, sizin bu tarz içerikler üretip çok sayıda insanın vaktini *boşa* harcamanız büyük bir yükümlülük. 
