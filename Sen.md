@@ -24,9 +24,9 @@ Bu yazıyı yazdığım esnada yaklaşık 10-15 canlı yayın yaptım. Bu canlı
 - **Çekiliş/bedava içerik dağıtımı yapın.** Bir yayıneviyle anlaşıp çekilişler yaparak çok fazla trafik alabildim, fakat izleyici kitlesinin kalitesini düşüren bir unsur. İlk etapta çekiliş vs yaparak izleyici kitlesi edinmek makul olabilir. Uzun vadede uygun formatta yapılmazsa zarar verebilir.
 
 Benim canlı yayınlarıma bu linklerden ulaşabilirsiniz:
-https://www.youtube.com/watch?v=7vb8UfWl_C8&list=PLTXQHe5cDvq3OXNhvrf-RFGSEGFI3lOUD
-https://www.youtube.com/watch?v=t2SUJGERoZ4&list=PLTXQHe5cDvq18znAaIdt7vSqXGTQ9kn_i
-https://www.youtube.com/watch?v=391UKO_lv7Q&list=PLTXQHe5cDvq3dMCh99-tmlzBhBqkqA9RR
+- [Kariyer / Yazılım Müh. üzerine](https://www.youtube.com/watch?v=7vb8UfWl_C8&list=PLTXQHe5cDvq3OXNhvrf-RFGSEGFI3lOUD)
+- [[Slayt] Web uygulaması kodlama](https://www.youtube.com/watch?v=t2SUJGERoZ4&list=PLTXQHe5cDvq18znAaIdt7vSqXGTQ9kn_i)
+- [[Timebendr] Mobil oyun kodlama](https://www.youtube.com/watch?v=391UKO_lv7Q&list=PLTXQHe5cDvq3dMCh99-tmlzBhBqkqA9RR)
 
 #### Röportaj
 #### Vlog
