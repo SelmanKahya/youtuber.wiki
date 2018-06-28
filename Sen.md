@@ -9,6 +9,25 @@ Videonun yazı ve resime kıyasla bir avantajı da sunum/toplum önünde konuşm
 ### Hangi tür video çekmeliyim?
 // Ekleniyor..
 #### Canlı yayınlar
+Bu yazıyı yazdığım esnada yaklaşık 10-15 canlı yayın yaptım. Bu canlı yayınlardan edindiğim tecrübe şu şekilde:
+
+- **İnsanlara değer katın.** Yaptığınız her ne ise kendinize ürettiğim bu içerik izleyiciye ne katacak diye sorun. Eğer bu soruyu cevaplayamıyorsanız verimsiz, belki de gereksiz bir yayın olacak. İlk yayınlarda kendinizi strese sokmayın, uzun vadede değer katacağınıza inanıyorsanız sabredin.
+- **Produksiyon kalitesi yüksek olmalı.** Aksi takdirde insanları uzun süre ekran başında tutmak oldukça zor. İyi bir kamera ve iyi bir ses kalitesi şart. Uzun vadede ekipmana yatırım yapmak mantıklı, fakat eldeki imkanlarla 10-20 video çekmeden kesinlikle para harcamanızı tavsiye etmiyorum.
+- **Yayın yaparken kullandığın uygulama önemli.** Ben OBS kullanıyorum, her özelliğini kurcalayıp yazılım canlı yayınları yapmak için en iyi ayarları bulmaya çalışıyorum. Örneğin FPS ve bitrate'in yüksek olmasına gerek olmadığını farkettim. Oyun izler gibi akışkan bir görüntüye ihtiyaç yok. Üstelik bitrate düşük olduğı takdirde TR'deki kullanıcılar izlerken daha az sıkıntı yaşıyor.
+- **Yayın arayüzü güzel olmalı.** OBS'te scene'ler yani ekranlar oluşturup aralarında geçiş yapabiliyorsunuz. Örneğin ben yayın başlıyor, giriş (kamera ve yazı), kod (tüm ekranım ve kenarda benim görüntüm), ben (tüm ekranda yalnızca ben) ve kapanış ekranları kullanıyorum. Bu arayüzleri internette bulabilir, photoshop gibi bir yazılımla kendi markanıza uygun hale getirebilirsiniz. Bu siteden bedava ve güzel arayüzlere ulaşabilirsiniz: https://streamlabs.com/library?s=22#/
+- **Güzel müzikler kullanın.** Yayın girişinde ve yayın boyunca güzel müzikler çalarak izleyicilerin daha güzel vakit geçirmesini sağlayın. Unutmayın, sizin müzik zevkiniz genele hitap etmeyebilir.
+- **Takvim belli olmalı.** Her perşembe 10'da gibi akılda kalacak bir takviminiz olsun ve düzenli yayınlar yapın. İnsanlar alışıyor ve katılım gitgide artıyor.
+- **Yayın akışını önceden belirleyin.** Yayın esnasında rasgele planla hareket etmek çok verimsiz oluyor, yayın esnasında 2 dakikada halledebileceğiniz birşey yayın esnasında 10 dakika sürebiliyor, insanların sabrı tükeniyor.
+- **Ne çok kısa ne çok uzun tutun.** Ürettiğiniz içeriğe uygun bir canlı yayın süresi belirlemeye çalışın. Örneğin yazılım ile alakalı 30 dakikalık bir canlı yayında çok birşeyi başaramayacaksınız. Fakat 4-5 saatlik bir yayın da hem sizi hem izleyiciyi yorar. Sürekli deneyimleyerek ve izleyici dinleyerek uygun bir süre aralığı bulmaya çalışın.
+- **İzleyenler ile konuşun.** Sürekli mesajları okuyup onlara hitap edin ve etkileşim kurun. İsimleri ezberlemeye çalışın. Fakat çok önemli bir nokta var, her mesaja cevap vermeye çalışmayın ve mesajların dikkatinizi dağıtmasına müsade etmeyin. Bu benim çok zorlandığım bir konu, tecrübeyle geliştirebilirsiniz kendinizi.
+- **Sosyal medyayı aktif kullanın.** Tüm canlı yayınları sosyal medya hesaplarınızdan önceden duyurun, herkes Youtube'dan bildirimi almayabilir, görmeyebilir.
+- **Çekiliş/bedava içerik dağıtımı yapın.** Bir yayıneviyle anlaşıp çekilişler yaparak çok fazla trafik alabildim, fakat izleyici kitlesinin kalitesini düşüren bir unsur. İlk etapta çekiliş vs yaparak izleyici kitlesi edinmek makul olabilir. Uzun vadede uygun formatta yapılmazsa zarar verebilir.
+
+Benim canlı yayınlarıma bu linklerden ulaşabilirsiniz:
+https://www.youtube.com/watch?v=7vb8UfWl_C8&list=PLTXQHe5cDvq3OXNhvrf-RFGSEGFI3lOUD
+https://www.youtube.com/watch?v=t2SUJGERoZ4&list=PLTXQHe5cDvq18znAaIdt7vSqXGTQ9kn_i
+https://www.youtube.com/watch?v=391UKO_lv7Q&list=PLTXQHe5cDvq3dMCh99-tmlzBhBqkqA9RR
+
 #### Röportaj
 #### Vlog
 #### Ürün inceleme
