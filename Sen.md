@@ -30,25 +30,25 @@ Benim canlı yayınlarıma bu linklerden ulaşabilirsiniz:
 - [[Timebendr] Mobil oyun kodlama](https://www.youtube.com/watch?v=391UKO_lv7Q&list=PLTXQHe5cDvq3dMCh99-tmlzBhBqkqA9RR)
 
 #### Röportaj
-- Ekleniyor.
+- eklenecek..
 
 #### Vlog
-- Ekleniyor.
+- eklenecek..
 
 #### Ürün inceleme
-- Ekleniyor.
+- eklenecek..
 
 #### How-to
-- Ekleniyor.
+- eklenecek..
 
 #### Soru-cevap
-- Ekleniyor.
+- eklenecek..
 
 #### Eğitimsel
-- Ekleniyor.
+- eklenecek..
 
 #### Motivasyonel
-- Ekleniyor.
+- eklenecek..
 
 ### Hangi kategoride video çekmeliyim?
 Ahlaki ve etik kaygılar güderek insanlara hayatlarına adapte edebilecekleri bir değer sağlamak çok önemli. Tamamiyle eğlence ve vakit öldürmeye yönelik içerik üretilmemesi gerektiği düşüncesindeyim. Bu tür içerikleri tüketmek yalnızca sizi etkiliyorken, sizin bu tarz içerikler üretip çok sayıda insanın vaktini *boşa* harcamanız büyük bir yükümlülük. 
@@ -61,12 +61,19 @@ Somut bir fikir vermesi açısından şu örneği aktarmak istiyorum; kanalımda
 Bunlara ek olarak, konu seçiminde sizin gündelik uğraşlarınız büyük rol oynamalı. Zoraki olmaması açısından vaktinizi en çok alan şey ne ise o konuda içerik üretmenizi tavsiye ediyorum. Bu benim için yazılım, sizin için çalıştığınız/çalışmak istediğiniz branş olabilir.
 
 ### Hangi ekipmanları almalıyım?
-// Ekleniyor..
-// Benim kullandığım ekipmanlar, tavsiye ettiğim giriş/orta/prof ekipmanlar, ..
+**Kamera:** Görüntü kalitesi videonun daha uzun süre izlenmesinde büyük rol oynuyor. İlk etapta elinizde ne varsa onunla başlamanızı tavsiye ediyorum. Cep telefonu ya da laptop kamerası güzel başlangıç. Ben de ilk videolarımı laptop kullanarak çektim, kulaklık bağlayıp ses kalitesini arttırmanız önemli. Yalnızca belirli bir gelire ulaştıktan sonra kameraya yatırım yapın.
+
+Ben Lumix G85 marka 4k mirrorless bir kamera kullanıyorum, şimdilik memnunum. 
+
+Canlı yayınlar için kamera: Başlangıç için laptop kamerasını ya da cep telefon kamerasını bilgisayara aktarıp yayın yapmak yeterli. Ben Lumix G85 marka mirrorless kamera görüntüsünü Elgato CamLink kullanarak OBS'e aktarıyorum. Clean HDMI çıktısı veren bir kamerayla siz de bunu yapabilirsiniz. Geçmişte popüler C920 webcam'i kullandım ve memnun kalmadım. Stüdyo tarzı ışıklandırmaya sahip değilsen kaliteli görüntü almak zor. 
+
+**Işık:** Ucuz bir kamera ile güzel ışıklandırılmış bir ortamda video performansı muhtemelen pahalı fakat kötü ışıklandırılmış ortamdaki video performansından çok daha iyi olacaktır. Kamera çok pahalı, fakat ışıklandırma bir o kadar ucuz. Bir milyon izlenmeyi aşan yazılıma giriş videosunu çekerken evdeki tüm portatif ışıkları önüme taşıdım, benim için yeterliydi. Sonrasında [şu tarz](https://www.amazon.com/Neewer-Dimmable-Professional-Photography-3200-5600K/dp/B01934RL0U/ref=sr_1_4?crid=2WBIQ1T05G0A7&keywords=newwer+led&qid=1574882429&sprefix=lan+cable%2Caps%2C185&sr=8-4) bir LED ışık paneliyle işimi biraz daha kolaylaştırdım.
+
+// Daha fazla detay eklenecek..
 
 ### Hangi yazılımları kullanmam gerekiyor? Montaj nasıl yapacağım?
-// Ekleniyor..
+// Eklenecek..
 
 ### Ne kadar para kazanabilirsin?
-// Ekleniyor..
+// Eklenecek..
 // Nasıl para kazanıyorsun, ne kadar kazanıyorsun, ..
