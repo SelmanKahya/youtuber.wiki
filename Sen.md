@@ -69,6 +69,10 @@ Canlı yayınlar için kamera: Başlangıç için laptop kamerasını ya da cep 
 
 **Işık:** Ucuz bir kamera ile güzel ışıklandırılmış bir ortamda video performansı muhtemelen pahalı fakat kötü ışıklandırılmış ortamdaki video performansından çok daha iyi olacaktır. Kamera çok pahalı, fakat ışıklandırma bir o kadar ucuz. Bir milyon izlenmeyi aşan yazılıma giriş videosunu çekerken evdeki tüm portatif ışıkları önüme taşıdım, benim için yeterliydi. Sonrasında [şu tarz](https://www.amazon.com/Neewer-Dimmable-Professional-Photography-3200-5600K/dp/B01934RL0U/ref=sr_1_4?crid=2WBIQ1T05G0A7&keywords=newwer+led&qid=1574882429&sprefix=lan+cable%2Caps%2C185&sr=8-4) bir LED ışık paneliyle işimi biraz daha kolaylaştırdım.
 
+**Mikrofon:** Ses kalitesini çok ucuz bir şekilde inanılmaz seviyeye çıkarabilirsiniz. Ben [20 dolarlık yaka mikrofonu](https://www.amazon.com/Sony-ECMCS3-Omnidirectional-Stereo-Microphone/dp/B0058MJX4O/ref=sr_1_3?crid=2WBIQ1T05G0A7&keywords=sony+lapel+mic&qid=1574882675&sprefix=lan+cable%2Caps%2C185&sr=8-3) kullanıyorum, oldukça memnunum. H1 marka ses kayıt cihazına bağlayıp ses kaydını oraya alıyor, sonra video üstüne sesi montaj esnasında koyuyorum. Siz cep telefonunuza takabileceğiniz ucuz bir mikrofonla başlayabilirsiniz. 
+
+Canlı yayın için mikrofon: İlk canlı yayınlarımda yaka mikrofonunu Zoom H1 marka ses kayıt cihazına bağlayıp USB üzerinden OBS'e aktarıyordum. İlk etapta yeterliydi, fakat sonrasında Behringer 502 USB marka mixer ve Audio-Technica AT2035 marka condenser mikrafon ile kaliteyi oldukça yukarı çıkarmam mümkün oldu. Başlangıç aşamasında [şu tarz](https://www.amazon.com/Microphone-Condenser-Recording-Streaming-669B/dp/B06XCKGLTP/ref=sr_1_3?crid=2WBIQ1T05G0A7&keywords=usb+microphone&qid=1574882920&sprefix=lan+cable%2Caps%2C185&sr=8-3) ucuz bir şey işinizi görecektir. Direk laptop mikrofonunu kullanmanızı tavsiye etmiyorum.
+
 // Daha fazla detay eklenecek..
 
 ### Hangi yazılımları kullanmam gerekiyor? Montaj nasıl yapacağım?
